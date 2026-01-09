@@ -1,0 +1,23 @@
+.bg-header-light {
+  background: url("../images/bg-desktop-light.jpg");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.bg-header-dark {
+  background: url("../images/bg-desktop-dark.jpg");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+@media (max-width: 676px) {
+  .bg-header-dark {
+    background: url("../images/bg-mobile-dark.jpg");
+  }
+  .bg-header-light {
+    background: url("../images/bg-mobile-light.jpg");
+    background-position: 190% center;
+  }
+}
